@@ -6,6 +6,7 @@
 
 | Projet | En deux mots | Fait avec |
 |---|---|---|
+| [geo-map](https://github.com/Zeid-Ibraheem/geo-map) | Une carte géopolitique du monde en globe : armées, nucléaire, énergie, conflits, alliances, frontières depuis 3000 av. J.-C. | JavaScript, MapLibre, Python, OpenStreetMap, GitHub Pages |
 | [pc-transfer](https://github.com/Zeid-Ibraheem/pc-transfer) | Envoyer fichiers, dossiers et texte entre PC et téléphone, sans fil ni compte, avec reprise après coupure ; compatible LocalSend | Flutter, Kotlin, HTTPS/TLS, GitHub Actions |
 | [homelab-control](https://github.com/Zeid-Ibraheem/homelab-control) | Allumer, surveiller et piloter ma tour depuis mon téléphone, à travers le réseau partagé de ma résidence | Flutter, SSH, Bash, systemd, Wake-on-LAN, Tailscale |
 | [my-pdfs](https://github.com/Zeid-Ibraheem/my-pdfs) | Ma bibliothèque PDF, avec mon propre serveur de 200 Go | Flutter, Python, SQLite |
